@@ -125,3 +125,18 @@ Bu proje kapsamında Transfer Learning yöntemi kullanılarak üç farklı meyve
 MobileNetV2 modeli kullanılarak gerçekleştirilen eğitim sonucunda test veri setinde %99,86 doğruluk elde edilmiştir.
 
 Sonuçlar, Transfer Learning yönteminin görüntü sınıflandırma problemlerinde başarılı şekilde uygulanabileceğini göstermektedir.
+
+## 📊 Model Sonuçları
+
+### Eğitim Başarısı
+![Accuracy](indir.png)
+
+### Eğitim Kaybı
+![Loss](indir%20(1).png)
+
+### Karışıklık Matrisi
+![Confusion Matrix](indir%20(2).png)
+
+### Tahmin Örnekleri
+![Tahmin 1](indir%20(3).png)
+![Tahmin 2](indir%20(4).png)
